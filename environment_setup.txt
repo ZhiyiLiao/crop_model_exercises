@@ -1,0 +1,7 @@
+1. Python 3.8  or  Python3.10
+
+2. Python packages: 
+pandas 2.0.3
+numpy 1.24.4
+scikit-learn 1.3.0
+pcse
