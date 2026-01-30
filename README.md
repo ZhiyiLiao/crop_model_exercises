@@ -12,33 +12,33 @@ These codes are developed as part of my self-directed training in crop modeling 
 
 ## Repository Structure
 
-### 1. WOFOST_PCSE
-Exercises using the PCSE framework to:
-- calibrate WOFOST parameters,
-- replace and preprocess weather inputs,
-- explore basic data assimilation approaches.
-
-### 2. Phenology
+### 1. Phenology
 Standalone implementations of crop phenology modules based on thermal time and development stage concepts.
 
-### 3. Soil
+### 2. Soil
 Soil-related modules, including soil physical properties and parameter handling.
 
-### 4. Soil Water Balance
+### 3. Soil Water Balance
 Implementation and testing of soil water balance processes.
 
-### 5. Soil Nitrogen Balance
+### 4. Soil Nitrogen Balance
 Simplified soil nitrogen balance and nitrogen availability simulations.
 
-### 6. Weather
+### 5. Weather
 Weather data preprocessing and format transformation for model inputs.
 
-### 7. Yield
+### 6. Yield
 Yield estimation components, including:
 - LAI simulation,
 - biomass accumulation,
 - dry matter partitioning, 
 - respiration processes.
+
+### 7. WOFOST_PCSE
+Exercises using the PCSE framework to:
+- calibrate WOFOST parameters,
+- replace and preprocess weather inputs,
+- explore basic data assimilation approaches.
 
 ## Research Context
 
